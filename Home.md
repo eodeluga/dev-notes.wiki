@@ -4,6 +4,6 @@ I plan to build this out to contain helpful how to's for various development top
 
 It would be great for others to contribute by way of topics or amendments where necessary.
 
-# Deployment
+## [Deployment](https://github.com/eodeluga/dev-notes/wiki/Deployment)
 
-# Testing
+## Testing
