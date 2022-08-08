@@ -7,4 +7,10 @@
 
 You should see **_Logged in as <your_email_address>_** in the terminal
 
-7. Now enter `heroku git:remote -a <your-heroku-app-name>`
+Add the Heroku git remote to your project
+
+7. Enter `heroku git:remote -a <your-heroku-app-name>`
+
+Now push your code up to Heroku
+
+8. Enter `git push heroku master`
