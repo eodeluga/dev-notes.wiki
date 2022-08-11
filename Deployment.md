@@ -1,1 +1,1 @@
-## [Deploying an application to Heroku](https://github.com/eodeluga/dev-notes/wiki/Deploying-an-application-to-Heroku)
+### [Deploying an application to Heroku](https://github.com/eodeluga/dev-notes/wiki/Deploying-an-application-to-Heroku)
