@@ -8,4 +8,4 @@ It would be great for others to contribute by way of topics or amendments where 
 
 ## Testing
 
-## Git
+## [Git](https://github.com/eodeluga/dev-notes/wiki/Git)
