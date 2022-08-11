@@ -1,0 +1,1 @@
+[Changing a commit message](https://github.com/eodeluga/dev-notes/wiki/Changing-a-commit-message)
