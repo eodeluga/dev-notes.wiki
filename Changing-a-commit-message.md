@@ -20,7 +20,7 @@ If you have already pushed the commit to GitHub.com, you will have to force push
 
 ### Changing the message of the most recently pushed commit
 
-1. Follow the [steps above](https://docs.github.com/en/articles/changing-a-commit-message#commit-has-not-been-pushed-online) to amend the commit message.
+1. Follow the [steps above](https://github.com/eodeluga/dev-notes/wiki/Changing-a-commit-message#commit-has-not-been-pushed-online) to amend the commit message.
 
 2. Use the push --force-with-lease command to force push over the old commit.
 
