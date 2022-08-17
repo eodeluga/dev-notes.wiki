@@ -1,1 +1,1 @@
-[NPM Authentication](https://github.com/eodeluga/dev-notes/wiki/NPM-Authentication)
+[NPM Authentication](https://github.com/eodeluga/dev-notes/wiki/NPM-authentication-with-GitHub)
