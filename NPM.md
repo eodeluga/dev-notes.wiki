@@ -1,0 +1,1 @@
+[NPM Authentication](https://github.com/eodeluga/dev-notes/wiki/NPM-Authentication)
