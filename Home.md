@@ -6,10 +6,10 @@ It would be great for others to contribute by way of topics or amendments where 
 
 ## [Deployment](https://github.com/eodeluga/dev-notes/wiki/Deployment)
 
-## Testing
-
 ## [Git](https://github.com/eodeluga/dev-notes/wiki/Git)
 
 ## [NPM](https://github.com/eodeluga/dev-notes/wiki/NPM)
 
 ## [Soft skills](https://github.com/eodeluga/dev-notes/wiki/Soft-skills)
+
+## Testing
