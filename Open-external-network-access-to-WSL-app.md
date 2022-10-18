@@ -7,4 +7,5 @@ The portproxy server listens for messages sent to a specific port and IPv4 addre
 ## Using netsh
 
 The following command allows any IPv4 address to connect to the local host using port 5432
+
 `netsh interface portproxy add v4tov4 listenport=5432 listenaddress=0.0.0.0 connectport=5432 connectaddress=127.0.0.1`
