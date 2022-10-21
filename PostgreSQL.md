@@ -59,6 +59,6 @@ If the database does not exist, then create one with the same name as the one to
 
 * Enter the SQL
 
-` ALTER USER <username> WITH PASSWORD <password>;`
+` ALTER USER <username> WITH PASSWORD '<password>';`
 
 * Ctrl + Z to exit
