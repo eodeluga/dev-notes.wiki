@@ -18,4 +18,4 @@ If you immediately start your terminal after setting up your .bashrc file, you w
 
 We are going to create a file in sudoers.d since we don’t want to modify it with the operating system file. This will prevent any issue if the operating system needs to update the actual sudoers file in the event of upgrades. First, we need to create a file where will put the filename as skip_sudo_pg.
 
-$ sudo visudo -f /etc/sudoers.d/skip_sudo_pg
+`sudo visudo -f /etc/sudoers.d/skip_sudo_pg`
