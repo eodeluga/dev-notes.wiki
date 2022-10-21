@@ -5,7 +5,7 @@ Every time we start a terminal, the OS will execute .bashrc* file and we are goi
 *Note: .bashrc is located at your home directory which usually at /home/<username>/.bashrc
 
 ```
-# Add this to the end of the file
+# Start postgres server at start up
 if ! pgrep -x "postgres" >/dev/null; then
     sudo pg_ctlcluster 12 main start
     echo "postgres service started using: sudo pg_ctlcluster 12 main start"
