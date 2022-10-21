@@ -62,3 +62,29 @@ You will need to restart WSL for the update to take effect. You can restart WSL 
 
 `wsl --shutdown`
 
+## Backing up a WSL instance
+
+* Get the installed distro
+
+`wsl --list`
+
+* Backup the instance (make sure to specify filename as a .tar)
+
+`wsl --export Ubuntu-20.04 ./wsl_backup.tar`
+
+## Fixing no Internet issue
+
+This is normally because DNS gets messed up
+
+* Backup the /etc/resolv.conf file
+
+`sudo mv /etc/resolv.conf /etc/resolv.conf.bak`
+
+* Delete the existing file. It is a symlink and a real file is needed
+`sudo rm -f /etc/resolv.conf`
+
+* Create a new file
+`sudo touch /etc/resolv.conf`
+
+* Set it read only otherwise WSL will remove it at reboot
+
