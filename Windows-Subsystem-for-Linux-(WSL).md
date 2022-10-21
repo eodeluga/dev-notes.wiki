@@ -22,7 +22,8 @@ The following command allows any IPv4 address to connect to the local host using
 
 ## Install support for Linux GUI apps
 
-### Prerequisites
+**Prerequisites**
+
 * You will need to be on Windows 11 Build 22000 or later to access this feature.
 * Installed driver for vGPU
 
@@ -34,7 +35,8 @@ To run Linux GUI apps, you should first install the driver matching your system 
 
 [NVIDIA GPU driver for WSL](https://developer.nvidia.com/cuda/wsl)
 
-### Fresh install - No prior WSL installation
+**Fresh install - No prior WSL installation**
+
 You can now install everything you need to run Windows Subsystem for Linux (WSL) by entering this command in an administrator PowerShell or Windows Command Prompt and then restarting your machine.
 
 `wsl --install`
@@ -45,7 +47,7 @@ You're now ready to begin using Linux GUI apps on WSL!
 
 For more info check [install WSL](https://learn.microsoft.com/en-us/windows/wsl/install).
 
-### Existing WSL install
+**Existing WSL install**
 
 If you already have WSL installed on your machine, you can update to the latest version that includes Linux GUI support by running the update command from an elevated command prompt.
 
