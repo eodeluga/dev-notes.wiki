@@ -25,3 +25,26 @@ Then, the content of the file
 ```
 %sudo   ALL=(ALL) NOPASSWD:/usr/bin/pg_ctlcluster
 ```
+* Note: The following restore instructions assume the use of default postgres user
+## Restoring a database from a plain .sql dump file
+
+If the database does not exist, then create one with the same name as the one to restore, otherwise skip the following two instructions.
+
+* Run pgsql as the postgres user
+`sudo -u postgres psql`
+
+* Create the database
+CREATE DATABASE <name>;
+
+* Press Ctrl + Z to exit
+
+* Now run the restore command
+`sudo -u postgres psql <db_name> < <path to .sql file>`
+
+## Restoring a database from a custom dump file
+
+* Similar to the above process except the restore tool is pgrestore
+`sudo -u postgres pg_restore -d <db_name> <path to .dump file>`
+
+
+
