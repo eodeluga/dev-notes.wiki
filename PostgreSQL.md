@@ -37,7 +37,7 @@ If the database does not exist, then create one with the same name as the one to
 
 * Create the database
 
-CREATE DATABASE <name>;
+`CREATE DATABASE <name>;`
 
 * Press Ctrl + Z to exit
 
