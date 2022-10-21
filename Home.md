@@ -10,6 +10,8 @@ It would be great for others to contribute by way of topics or amendments where 
 
 ## [Node](https://github.com/eodeluga/dev-notes/wiki/Node)
 
+## [PostgreSQL](https://github.com/eodeluga/dev-notes/wiki/PostgreSQL)
+
 ## [Soft skills](https://github.com/eodeluga/dev-notes/wiki/Soft-skills)
 
 ## Testing
