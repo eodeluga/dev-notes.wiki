@@ -78,13 +78,29 @@ This is normally because DNS gets messed up
 
 * Backup the /etc/resolv.conf file
 
-`sudo mv /etc/resolv.conf /etc/resolv.conf.bak`
+    `sudo mv /etc/resolv.conf /etc/resolv.conf.bak`
 
-* Delete the existing file. It is a symlink and a real file is needed
-`sudo rm -f /etc/resolv.conf`
+* Delete the existing file as it's a symlink and a real file is needed
+
+    `sudo rm -f /etc/resolv.conf`
 
 * Create a new file
-`sudo touch /etc/resolv.conf`
 
-* Set it read only otherwise WSL will remove it at reboot
+    `sudo touch /etc/resolv.conf`
+
+* Open the file and add the following:
+
+    `sudo nano /etc/resolv,conf`
+
+* Add the following lines and save the file:
+
+```
+[network]
+generateResolvConf = false
+nameserver <your router IP address or 8.8.8.8>
+```
+
+* Set the file to read only otherwise WSL will remove your changes at boot
+
+`sudo chattr +i /etc/resolv.conf`
 
