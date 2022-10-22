@@ -90,14 +90,18 @@ This is normally because DNS gets messed up
 
 * Open the file and add the following:
 
-    `sudo nano /etc/resolv,conf`
+    `sudo nano /etc/resolv.conf`
 
+* Get your DNS server IP address
+    `ip route list`
+
+    **Note:** Copy the IP address line that starts default via... **
 * Add the following lines and save the file:
 
     ```
     [network]
     generateResolvConf = false
-    nameserver <your router IP address or 8.8.8.8>
+    nameserver <IP address WSL, your router IP address or 8.8.8.8>
     ```
 
 * Set the file to read only otherwise WSL will remove your changes at boot
