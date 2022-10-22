@@ -8,7 +8,7 @@ Proxying ports is useful when a process binds on one (maybe only the local) inte
 
 The portproxy server listens for messages sent to a specific port and IPv4 address. It maps a port and IPv4 address to send messages received after establishing a separate TCP connection.
 
-  ### Using netsh
+    **Using netsh**
   
   The following command allows any IPv4 address to connect to the local host using port 5432
   
