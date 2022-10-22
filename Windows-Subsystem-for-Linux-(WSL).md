@@ -94,13 +94,13 @@ This is normally because DNS gets messed up
 
 * Add the following lines and save the file:
 
-```
-[network]
-generateResolvConf = false
-nameserver <your router IP address or 8.8.8.8>
-```
+    ```
+    [network]
+    generateResolvConf = false
+    nameserver <your router IP address or 8.8.8.8>
+    ```
 
 * Set the file to read only otherwise WSL will remove your changes at boot
 
-`sudo chattr +i /etc/resolv.conf`
+    `sudo chattr +i /etc/resolv.conf`
 
