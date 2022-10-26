@@ -93,7 +93,7 @@ npm install typescript ts-node @types/node --save-dev
 This creates a package.json with an initial setup for your TypeScript app.
 ````
 
-Now, create a tsconfig.json file in the root of your project:
+Now, create a **_tsconfig.json_** file in the root of your project:
 
 ``touch tsconfig.json``
  
@@ -131,13 +131,32 @@ This creates a new prisma directory with your Prisma schema file and configures 
 
 * [Create a postgreSQL database](PostgreSQL#creating-a-database)
 
-* Edit the .env file as appropriate
+* Edit the **_.env_** file as appropriate
 
   ``DATABASE_URL="postgresql://<username>:<password>@localhost:5432/<database_name>"``
 
 * Build the database schema
 
-  Edit the prisma/prisma.schema file by adding [data models](#functions-of-prisma-models) to it
+  Edit the **_prisma/prisma.schema_** file by adding [data models](#functions-of-prisma-models) to it such as the user model as shown
+
+  ````
+  // This is your Prisma schema file,
+  // learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+  generator client {
+    provider = "prisma-client-js"
+  }
+
+  datasource db {
+    provider = "postgresql"
+    url      = env("DATABASE_URL")
+  }
+
+  model User {
+    id Int @id @default(autoincrement())
+    name String
+  }
+  ````
 
 ### Database already exists
 
