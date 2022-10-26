@@ -135,6 +135,10 @@ This creates a new prisma directory with your Prisma schema file and configures 
 
   ``DATABASE_URL="postgresql://<username>:<password>@localhost:5432/<database_name>"``
 
+* Build the database schema
+
+  Edit the prisma/prisma.schema file by adding [data models](#functions-of-prisma-models) to it
+
 ### Database already exists
 
 
