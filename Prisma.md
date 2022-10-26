@@ -1,4 +1,4 @@
-# [What is Prisma](#Prisma:-Quickstart-guide)
+# [What is Prisma](Prisma:-Quickstart-guide)
 
 
 
