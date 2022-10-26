@@ -1,4 +1,4 @@
-[Create a postgreSQL database](dev-notes/Prisma)
+[Create a postgreSQL database](dev-notes/wiki/Prisma)
 # What is Prisma?
 
 Prisma is an [open source](https://github.com/prisma/prisma) next-generation ORM. It consists of the following parts:
