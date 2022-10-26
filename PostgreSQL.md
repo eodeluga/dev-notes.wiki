@@ -29,7 +29,7 @@ Then, the content of the file
 
 # Creating a database
 
-* Run pgsql as the postgres user
+* Run psql as the postgres user
 
 `sudo -u postgres psql`
 
