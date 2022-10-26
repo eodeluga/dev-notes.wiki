@@ -53,7 +53,7 @@ If the database does not exist, then create one with the same name as the one to
 
 `sudo -u postgres pg_restore -d <db_name> <path to .dump file>`
 
-## Change the password of a user in the database
+# Change the password of a user in the database
 
 * Start psql
 
