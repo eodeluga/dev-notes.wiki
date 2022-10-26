@@ -1,7 +1,7 @@
 # Changing a commit message
 
 ## Commit has not been pushed online
-If the commit only exists in your local repository and has not been pushed, you can amend the commit message with the git commit --amend command.
+If the commit only exists in your local repository and has not been pushed to your online repository, then you can amend the commit message with the git commit --amend command.
 
 1. On the command line, navigate to the repository that contains the commit you want to amend.
 
