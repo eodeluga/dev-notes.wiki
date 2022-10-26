@@ -120,8 +120,22 @@ To create a prisma schema for an existing database, do the following.
 
   ``npx prisma db pull``
 
-  This commands reads the DATABASE_URL environment variable that's defined in .env and connects to your database.
+  This commands reads the **_DATABASE_URL_** environment variable that's defined in .env and connects to your database.
   Once the connection is established, it introspects the database (i.e. it reads the database schema).
   It then translates the database schema into a Prisma data model.
 
   After the introspection is complete, your Prisma schema file was updated:
+
+### 3. Generate the prisma client
+
+To interact with the database using code, a prisma client must now be installed and configured
+
+``npx prisma generate``
+
+This does three things:
+
+* Searches the current directory and parent directories to find the applicable npm project. It will create a package.json file in the current directory if it cannot find one.
+
+* Installs the @prisma/client into the npm project if it is not already present.
+
+* Inspects the current directory to find a Prisma schema file to process. It will then generate a customized [Prisma Client](https://github.com/prisma/prisma-client-js) for your project.
