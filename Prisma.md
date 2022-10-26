@@ -1,4 +1,3 @@
-[Create a postgreSQL database](PostgreSQL#creating-a-database)
 # What is Prisma?
 
 Prisma is an [open source](https://github.com/prisma/prisma) next-generation ORM. It consists of the following parts:
@@ -124,13 +123,13 @@ Finally, set up Prisma with the init command of the Prisma CLI:
 This creates a new prisma directory with your Prisma schema file and configures postgresql as your database provider. It also creates a .env file containing the DATABASE_URL environment variable to store the database connection string.
 
 
-## Configure database access
+### 2. Configure database access
 
 The next steps differ depending on whether you have an existing database or need to create one from scratch.
 
-### No existing database
+#### No existing database
 
-* [Create a postgreSQL database](wiki/dev-notes)
+* [Create a postgreSQL database](PostgreSQL#creating-a-database)
 
 Edit the .env file as appropriate
 
