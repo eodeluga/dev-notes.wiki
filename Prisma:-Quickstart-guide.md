@@ -47,7 +47,7 @@ Finally, set up Prisma with the init command of the Prisma CLI:
 
 ``npx prisma init --datasource-provider postgresql``
 
-This creates a new prisma directory with your Prisma schema file and configures postgresql as your database provider. It also creates a .env file containing the DATABASE_URL environment variable to store the database connection string.
+This creates a new prisma directory with your Prisma schema file and configures postgresql as your database provider. It also creates a .env file containing the **_DATABASE_URL_** environment variable to store the database connection string.
 
 
 ### 2. Configure database access
@@ -62,9 +62,11 @@ This creates a new prisma directory with your Prisma schema file and configures 
 
   ``DATABASE_URL="postgresql://<username>:<password>@localhost:5432/<database_name>"``
 
-* Build the database schema
+* Model your data in the Prisma schema
 
-  Edit the **_prisma/prisma.schema_** file by adding [data models](#functions-of-prisma-models) to it such as the user model as shown
+  The Prisma schema provides an intuitive way to model data.
+
+  Edit the **_prisma/prisma.schema_** file by adding a [data model](#functions-of-prisma-models) to it such as the user model as shown
 
   ````
   // This is your Prisma schema file,
@@ -85,4 +87,27 @@ This creates a new prisma directory with your Prisma schema file and configures 
   }
   ````
 
+  Models in the Prisma schema have two main purposes:
+
+  * Represent the tables in the underlying database
+  * Serve as foundation for the generated Prisma Client API
+
+* Run a migration to create your database tables with Prisma Migrate
+
+  At this point, you have a Prisma schema but no database yet.
+  Run the following command to create the database and the User table represented by the schema models.
+
+  ``npx prisma migrate dev --name init``
+
+  This command did two things:
+
+  * It creates a new SQL migration file for this migration in the prisma/migrations directory.
+  * It runs the SQL migration file against the database.
+
+  Because the database file didn't exist before, the command also created it inside the prisma directory with the name dev.db as defined via the environment variable in the .env file.
+
 ### Database already exists
+
+* Edit the **_.env_** file as appropriate
+
+  ``DATABASE_URL="postgresql://<username>:<password>@localhost:5432/<database_name>"``
