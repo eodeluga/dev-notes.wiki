@@ -71,6 +71,73 @@ There are two major workflows for "getting" a data model into your Prisma schema
 
 Once the data model is defined, you can [generate Prisma Client](https://www.prisma.io/docs/concepts/components/prisma-client/working-with-prismaclient/generating-prisma-client) which will expose CRUD and more queries for the defined models. If you're using TypeScript, you'll get full type-safety for all queries (even when only retrieving the subsets of a model's fields).
 
+# Getting started - Quickstart guide
+
+## Prerequisites
+
+You need Node.js v14.17.0 or higher for this guide (learn more about [system requirements](https://www.prisma.io/docs/reference/system-requirements)) and [postgreSQL](https://github.com/eodeluga/dev-notes/wiki/PostgreSQL)
+
+### 1. Create TypeScript project and set up Prisma
+As a first step, create a project directory and navigate into it:
+
+````
+mkdir hello-prisma 
+cd hello-prisma 
+````
+
+Next, initialize a TypeScript project using npm:
+
+````
+npm init -y 
+npm install typescript ts-node @types/node --save-dev 
+This creates a package.json with an initial setup for your TypeScript app.
+````
+
+Now, create a tsconfig.json file in the root of your project:
+
+``touch tsconfig.json``
+ 
+With the tsconfig.json file in place, add the following configuration to it:
+
+````
+tsconfig.json
+{
+  "compilerOptions": {
+    "sourceMap": true,
+    "outDir": "dist",
+    "strict": true,
+    "lib": ["esnext"],
+    "esModuleInterop": true
+  }
+}
+````
+
+Then, install the Prisma CLI as a development dependency in the project:
+
+``npm install prisma --save-dev``
+
+Finally, set up Prisma with the init command of the Prisma CLI:
+
+``npx prisma init --datasource-provider postgresql``
+
+This creates a new prisma directory with your Prisma schema file and configures postgresql as your database provider. It also creates a .env file containing the DATABASE_URL environment variable to store the database connection string.
+
+
+## Configure database access
+
+The next steps differ depending on whether you have an existing database or need to create one from scratch.
+
+### No existing database
+
+Edit the .env file as appropriate
+
+``DATABASE_URL="postgresql://<username>:<password>@localhost:5432/<database_name>"``
+
+### Database already exists
+
+
+
+
 ## Accessing your database with Prisma Client
 
 ### Generating Prisma Client
