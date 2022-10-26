@@ -12,7 +12,7 @@ if ! pgrep -x "postgres" >/dev/null; then
 fi
 ```
 
-## Stop elevation request prompts
+### Stop elevation request prompts
 
 If you immediately start your terminal after setting up your .bashrc file, you will notice that you will be asked for a password since starting service requires you to be a superuser. Hence, we are going to fix this issue by whitelisting the command to not have to input a password.
 
