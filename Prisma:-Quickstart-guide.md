@@ -92,10 +92,11 @@ This creates a new prisma directory with your Prisma schema file and configures 
   * Represent the tables in the underlying database
   * Serve as foundation for the generated Prisma Client API
 
-* Run a migration to create your database tables with Prisma Migrate
+* Build database tables by running a schema migration
 
-  At this point, you have a Prisma schema but no database yet.
-  Run the following command to create the database and the User table represented by the schema models.
+  At this point, you have a Prisma schema but an empty database.
+
+  Run the following command to create database tables represented by the schema model.
 
   ``npx prisma migrate dev --name init``
 
@@ -104,7 +105,7 @@ This creates a new prisma directory with your Prisma schema file and configures 
   * It creates a new SQL migration file for this migration in the prisma/migrations directory.
   * It runs the SQL migration file against the database.
 
-  Because the database file didn't exist before, the command also created it inside the prisma directory with the name dev.db as defined via the environment variable in the .env file.
+  Because the Prisma database file didn't exist before, the command also created it inside the prisma directory with the name **_dev.db_** as defined via the environment variable in the .env file.
 
 ### Database already exists
 
