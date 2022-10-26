@@ -27,7 +27,9 @@ Then, the content of the file
 ```
 * Note: The following restore instructions assume the use of default postgres user
 
-## Restoring a database from a plain .sql dump file
+# Restoring a database
+
+## Restoring from a plain .sql dump file
 
 If the database does not exist, then create one with the same name as the one to restore, otherwise skip the following two instructions.
 
@@ -45,7 +47,7 @@ If the database does not exist, then create one with the same name as the one to
 
 `sudo -u postgres psql <db_name> < <path to .sql file>`
 
-## Restoring a database from a custom dump file
+## Restoring from a custom dump file
 
 * Similar to the above process except the restore tool is pgrestore
 
