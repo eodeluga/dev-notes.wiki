@@ -15,7 +15,7 @@ You can create commits on behalf of your organization by adding a trailer to the
 
 The new commit and message will appear in your repository host the next time you push.
 
-## Amending older or multiple commit messages
+## Amending older or multiple commit messages already pushed
 If you have already pushed the commit, you will have to force push a commit with an amended message.
 
 **We strongly discourage force pushing, since this changes the history of your repository. If you force push, people who have already cloned your repository will have to manually fix their local history.**
