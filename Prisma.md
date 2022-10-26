@@ -1,5 +1,5 @@
 # [What is Prisma](https://github.com/eodeluga/dev-notes/wiki/Prisma:-What-is-Prisma)
-# [Quickstart guide](https://github.com/eodeluga/dev-notes/wiki/Prisma:-Quickstart-guide)
+# [Getting started](https://github.com/eodeluga/dev-notes/wiki/Prisma:-Quickstart-guide)
 
 
 
