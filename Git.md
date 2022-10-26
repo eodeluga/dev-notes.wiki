@@ -1,7 +1,7 @@
 # Changing a commit message
 
 ## Commit has not been pushed online
-If the commit only exists in your local repository and has not been pushed to GitHub.com, you can amend the commit message with the git commit --amend command.
+If the commit only exists in your local repository and has not been pushed, you can amend the commit message with the git commit --amend command.
 
 1. On the command line, navigate to the repository that contains the commit you want to amend.
 
@@ -13,10 +13,10 @@ You can add a co-author by adding a trailer to the commit. For more information,
 
 You can create commits on behalf of your organization by adding a trailer to the commit. For more information, see "[Creating a commit on behalf of an organization](https://docs.github.com/en/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/creating-a-commit-on-behalf-of-an-organization)"
 
-The new commit and message will appear on GitHub.com the next time you push.
+The new commit and message will appear in your repository host the next time you push.
 
 ## Amending older or multiple commit messages
-If you have already pushed the commit to GitHub.com, you will have to force push a commit with an amended message.
+If you have already pushed the commit, you will have to force push a commit with an amended message.
 
 **We strongly discourage force pushing, since this changes the history of your repository. If you force push, people who have already cloned your repository will have to manually fix their local history.**
 
