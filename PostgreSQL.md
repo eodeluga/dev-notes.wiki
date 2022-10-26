@@ -43,7 +43,7 @@ Then, the content of the file
 
 ## Restoring from a plain .sql dump file
 
-If the database does not exist, then [create a database](https://github.com/eodeluga/dev-notes/wiki/PostgreSQL/#creating-a-database) with the same name as the one to restore, otherwise skip the following two instructions.
+If the database does not exist, then [create a database](#creating-a-database) with the same name as the one to restore, otherwise skip the following two instructions.
 
 * Now run the restore command
 
