@@ -1,4 +1,4 @@
-# [What is Prisma](Prisma: What is Prisma)
+# [What is Prisma](https://github.com/eodeluga/dev-notes/wiki/Prisma:-What-is-Prisma)
 
 
 
