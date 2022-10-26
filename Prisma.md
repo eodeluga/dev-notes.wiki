@@ -129,6 +129,8 @@ The next steps differ depending on whether you have an existing database or need
 
 ### No existing database
 
+* [Create a postgreSQL database](wiki/dev-notes)
+
 Edit the .env file as appropriate
 
 ``DATABASE_URL="postgresql://<username>:<password>@localhost:5432/<database_name>"``
