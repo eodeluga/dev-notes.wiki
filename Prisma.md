@@ -1,4 +1,4 @@
-# [What is Prisma](Prisma/:/What-is-Prisma)
+# [What is Prisma](Prisma - What-is-Prisma)
 
 
 
