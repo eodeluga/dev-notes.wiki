@@ -125,15 +125,15 @@ This creates a new prisma directory with your Prisma schema file and configures 
 
 ### 2. Configure database access
 
-The next steps differ depending on whether you have an existing database or need to create one from scratch.
+[There are two main ways to access the data in a database](#getting-a-data-model), and with that the next steps differ depending on whether you have an existing database or need to create one from scratch.
 
 #### No existing database
 
 * [Create a postgreSQL database](PostgreSQL#creating-a-database)
 
-Edit the .env file as appropriate
+* Edit the .env file as appropriate
 
-``DATABASE_URL="postgresql://<username>:<password>@localhost:5432/<database_name>"``
+  ``DATABASE_URL="postgresql://<username>:<password>@localhost:5432/<database_name>"``
 
 ### Database already exists
 
