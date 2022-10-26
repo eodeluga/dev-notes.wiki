@@ -16,9 +16,10 @@ Next, initialize a TypeScript project using npm:
 
 ````
 npm init -y 
-npm install typescript ts-node @types/node --save-dev 
-This creates a package.json with an initial setup for your TypeScript app.
+npm install typescript ts-node @types/node --save-dev
 ````
+
+This creates a package.json with an initial setup for your TypeScript app.
 
 Now, create a **_tsconfig.json_** file in the root of your project:
 
