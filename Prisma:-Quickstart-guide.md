@@ -107,8 +107,20 @@ This creates a new prisma directory with your Prisma schema file and configures 
 
   Because the Prisma database file didn't exist before, the command also created it inside the prisma directory with the name **_dev.db_** as defined via the environment variable in the .env file.
 
-### Database already exists
+#### Database already exists
+
+To create a prisma schema for an existing database, do the following.
 
 * Edit the **_.env_** file as appropriate
 
   ``DATABASE_URL="postgresql://<username>:<password>@localhost:5432/<database_name>"``
+
+* Introspect the existing database to create a prisma data model of it (schema)
+
+  ``npx prisma db pull``
+
+  This commands reads the DATABASE_URL environment variable that's defined in .env and connects to your database.
+  Once the connection is established, it introspects the database (i.e. it reads the database schema).
+  It then translates the database schema into a Prisma data model.
+
+  After the introspection is complete, your Prisma schema file was updated:
