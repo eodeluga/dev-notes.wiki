@@ -1,4 +1,5 @@
 ## Add "allow" rule to Windows firewall for WSL2 network
+Open a Windows PowerShell prompt
 
 `New-NetFirewallRule -DisplayName "WSL" -Direction Inbound  -InterfaceAlias "vEthernet (WSL)"  -Action Allow`
 
