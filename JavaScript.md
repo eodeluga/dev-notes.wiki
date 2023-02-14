@@ -17,7 +17,7 @@ b.one = 4;
 console.log(a.one); // 4
 ````
 
-You can make changes to an object by cloning it and making changes to the new object using ````Object.assign()````
+You can make changes to an object by cloning it and having those changes reflected only in the new object using ````Object.assign()````
 
 ````
 const changeObj = (obj, prop, value) => Object.assign({}, obj, { [prop]: value });
