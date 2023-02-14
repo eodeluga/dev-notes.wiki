@@ -2,7 +2,7 @@
 
 ## Pass by reference
 
-If you assign an object to variable a and then assign a new variable b to a, any change made to b affects a
+If you assign an object to a variable (**a**), then assign **a** to a new variable (**b**), any change made to **b** affects **a** too.
 
 ````
 const a = {
