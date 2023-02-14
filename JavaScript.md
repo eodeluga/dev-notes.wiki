@@ -1,6 +1,6 @@
 # JavaScript
 
-## Pass by reference
+## Objects are assigned / passed by reference
 
 If you assign an object to a variable (**a**), then assign **a** to a new variable (**b**), any change made to **b** affects **a** too.
 
@@ -16,3 +16,6 @@ b.one = 4;
 
 console.log(a.one);
 // 4
+````
+
+You can make changes to an object by assigning the object and those changes to a new object using ````Object.assign()````
