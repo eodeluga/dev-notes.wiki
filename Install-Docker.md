@@ -56,11 +56,15 @@ These optional post-installation procedures shows you how to configure your Linu
 
 2. Add your user to the docker group.
 
-````sudo usermod -aG docker $USER````
+````
+sudo usermod -aG docker $USER
+````
 
 3. Activate the changes to groups:
 
-````newgrp docker````
+````
+newgrp docker
+````
 
 Verify that you can run docker commands without sudo.
 
