@@ -92,6 +92,7 @@ nano ~/.bashrc
 ````
 
 5. Add the following to the end of the file
+This starts the daemon if it is not already running.
 ````
 # Start Docker daemon at start up
 if ! pgrep -x "dockerd" >/dev/null; then
