@@ -50,3 +50,80 @@ To install the latest version, run:
 sudo docker run hello-world
 ````
 This command downloads a test image and runs it in a container. When the container runs, it prints a confirmation message and exits.
+
+
+## Linux post-installation steps for Docker Engine
+These optional post-installation procedures shows you how to configure your Linux host machine to work better with Docker.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+### Manage Docker as a non-root user
+The Docker daemon binds to a Unix socket, not a TCP port. By default it’s the _root_ user that owns the Unix socket, and other users can only access it using _sudo_. The Docker daemon always runs as the _root_ user.
+
+If you don’t want to preface the _docker_ command with _sudo_, create a Unix group called _docker_ and add users to it. When the Docker daemon starts, it creates a Unix socket accessible by members of the _docker_ group. On some Linux distributions, the system automatically creates this group when installing Docker Engine using a package manager. In that case, there is no need for you to manually create the group.
+
+Warning
+
+The docker group grants root-level privileges to the user. For details on how this impacts security in your system, see [Docker Daemon Attack Surface](https://docs.docker.com/engine/security/#docker-daemon-attack-surface).
+
+Note
+
+To run Docker without root privileges, see [Run the Docker daemon as a non-root user (Rootless mode)](https://docs.docker.com/engine/security/rootless/).
+
+To create the docker group and add your user:
+
+Create the docker group.
+
+
+ sudo groupadd docker
+Add your user to the docker group.
+
+
+ sudo usermod -aG docker $USER
+Log out and log back in so that your group membership is re-evaluated.
+
+If you’re running Linux in a virtual machine, it may be necessary to restart the virtual machine for changes to take effect.
+
+You can also run the following command to activate the changes to groups:
+
+
+ newgrp docker
+Verify that you can run docker commands without sudo.
+
+
+ docker run hello-world
+This command downloads a test image and runs it in a container. When the container runs, it prints a message and exits.
+
+If you initially ran Docker CLI commands using sudo before adding your user to the docker group, you may see the following error:
+
+WARNING: Error loading config file: /home/user/.docker/config.json -
+stat /home/user/.docker/config.json: permission denied
+This error indicates that the permission settings for the ~/.docker/ directory are incorrect, due to having used the sudo command earlier.
+
+To fix this problem, either remove the ~/.docker/ directory (it’s recreated automatically, but any custom settings are lost), or change its ownership and permissions using the following commands:
+
+
+ sudo chown "$USER":"$USER" /home/"$USER"/.docker -R
+ sudo chmod g+rwx "$HOME/.docker" -R
+Configure Docker to start on boot with systemd
+Many modern Linux distributions use systemd to manage which services start when the system boots. On Debian and Ubuntu, the Docker service starts on boot by default. To automatically start Docker and containerd on boot for other Linux distributions using systemd, run the following commands:
+
+
+ sudo systemctl enable docker.service
+ sudo systemctl enable containerd.service
+To stop this behavior, use disable instead.
+
+
+ sudo systemctl disable docker.service
+ sudo systemctl disable containerd.service
