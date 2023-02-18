@@ -66,7 +66,32 @@ sudo usermod -aG docker $USER
 newgrp docker
 ````
 
-## Running Docker under WSL
+### Running Docker under WSL
+Because WSL doesn't boot with Systemd, you cannot start Docker at boot time in the traditional way via a service. So alternatively, you can run the _docker_ command as a daemon via a bashrc script.
+
+This command requires sudo elevation, so to avoid being prompted for a password every time, the command can be added to the _sudoers_ list as follows
+
+1. Create a sudo skip script file
+````
+sudo touch /etc/sudoers.d/skip_sudo_docker
+````
+
+2. Open the file
+````
+sudo nano /etc/sudoers.d/skip_sudo_docker
+````
+
+3. Edit the file with the following
+````
+%sudo   ALL=(ALL) NOPASSWD:/usr/bin/docker
+````
+
+4. Now edit the .bashrc file
+````
+nano ~/.bashrc
+````
+
+
 Run Docker daemon automatically at boot time via your profile file. To do this without your command line prompting for passwords, run the following command:
 
 ````
