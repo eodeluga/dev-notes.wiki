@@ -46,6 +46,8 @@ To install the latest version, run:
 
 3. Verify that the Docker Engine installation is successful by running the _hello-world_ image:
 
-    sudo docker run hello-world
+````
+sudo docker run hello-world
+````
 
 This command downloads a test image and runs it in a container. When the container runs, it prints a confirmation message and exits.
