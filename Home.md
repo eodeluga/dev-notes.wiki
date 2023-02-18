@@ -6,6 +6,8 @@ It would be great for others to contribute by way of topics or amendments where 
 
 ## [Deployment](https://github.com/eodeluga/dev-notes/wiki/Deployment)
 
+## [Docker](https://github.com/eodeluga/dev-notes/wiki/Install-Docker)
+
 ## [Git](https://github.com/eodeluga/dev-notes/wiki/Git)
 
 ## [Node](https://github.com/eodeluga/dev-notes/wiki/Node)
