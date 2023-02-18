@@ -60,7 +60,7 @@ These optional post-installation procedures shows you how to configure your Linu
     sudo groupadd docker
 
 2. Add your user to the docker group.
-    sudo usermod -aG docker $USER
+````sudo usermod -aG docker $USER````
 
 Log out and log back in so that your group membership is re-evaluated.
 
