@@ -66,31 +66,29 @@ sudo usermod -aG docker $USER
 newgrp docker
 ````
 
-Verify that you can run docker commands without sudo.
+## Running Docker under WSL
+Run Docker daemon automatically at boot time via your profile file. To do this without your command line prompting for passwords, run the following command:
 
-    docker run hello-world
+````
+sudo visudo
+````
 
-This command downloads a test image and runs it in a container. When the container runs, it prints a message and exits.
+This will open your /etc/sudoers file, which controls how sudo command are executed. We’ll want to allow our user to start dockerd without being prompted for a password. Add the following line to the bottom:
 
-If you initially ran Docker CLI commands using sudo before adding your user to the docker group, you may see the following error:
-
-WARNING: Error loading config file: /home/user/.docker/config.json -
-stat /home/user/.docker/config.json: permission denied
-This error indicates that the permission settings for the ~/.docker/ directory are incorrect, due to having used the sudo command earlier.
-
-To fix this problem, either remove the ~/.docker/ directory (it’s recreated automatically, but any custom settings are lost), or change its ownership and permissions using the following commands:
+$USER ALL=(ALL) NOPASSWD: /usr/bin/dockerd
 
 
- sudo chown "$USER":"$USER" /home/"$USER"/.docker -R
- sudo chmod g+rwx "$HOME/.docker" -R
-Configure Docker to start on boot with systemd
-Many modern Linux distributions use systemd to manage which services start when the system boots. On Debian and Ubuntu, the Docker service starts on boot by default. To automatically start Docker and containerd on boot for other Linux distributions using systemd, run the following commands:
+Now, we will update our profile file to automatically run the docker daemon if it’s not running yet. This can be done by adding the following lines to your profile. Please note, I’m using the zsh shell. If you’re using bash (like most people), you’ll need to change .zshrc by .bashrc.
 
+echo '# Start Docker daemon automatically when logging in if not running.' >> ~/.zshrc
+echo 'RUNNING=`ps aux | grep dockerd | grep -v grep`' >> ~/.zshrc
+echo 'if [ -z "$RUNNING" ]; then' >> ~/.zshrc
+echo '    sudo dockerd > /dev/null 2>&1 &' >> ~/.zshrc
+echo '    disown' >> ~/.zshrc
+echo 'fi' >> ~/.zshrc
+Finally, add your username to the docker group, so you don’t need to use sudo to run Docker commands.
 
- sudo systemctl enable docker.service
- sudo systemctl enable containerd.service
-To stop this behavior, use disable instead.
+sudo usermod -a -G docker $USER
+Logout and log back in (or open a new terminal) for all changes to take effect. With the changes in effect, you should be able to run:
 
-
- sudo systemctl disable docker.service
- sudo systemctl disable containerd.service
+docker run hello-world
