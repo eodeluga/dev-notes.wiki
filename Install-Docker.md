@@ -41,6 +41,7 @@ sudo apt-get update
 2. Install Docker Engine, containerd, and Docker Compose.
 
 To install the latest version, run:
+
     sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
 
 3. Verify that the Docker Engine installation is successful by running the _hello-world_ image:
