@@ -67,23 +67,23 @@ newgrp docker
 ````
 
 ### Running Docker under WSL
-Because WSL doesn't boot with Systemd, you cannot start Docker at boot time in the traditional way via a service. So alternatively, you can run the _docker_ command as a daemon via a bashrc script.
+Because WSL doesn't boot with Systemd, you cannot start the Docker daemon at boot time in the traditional way via a service. So alternatively, you can run the _dockerd_ command via a bashrc script.
 
 This command requires sudo elevation, so to avoid being prompted for a password every time, the command can be added to the _sudoers_ list as follows
 
 1. Create a sudo skip script file
 ````
-sudo touch /etc/sudoers.d/skip_sudo_docker
+sudo touch /etc/sudoers.d/skip_sudo_dockerd
 ````
 
 2. Open the file
 ````
-sudo nano /etc/sudoers.d/skip_sudo_docker
+sudo nano /etc/sudoers.d/skip_sudo_dockerd
 ````
 
 3. Edit the file with the following
 ````
-%sudo   ALL=(ALL) NOPASSWD:/usr/bin/docker
+%sudo   ALL=(ALL) NOPASSWD:/usr/bin/dockerd
 ````
 
 4. Now edit the .bashrc file
@@ -91,29 +91,18 @@ sudo nano /etc/sudoers.d/skip_sudo_docker
 nano ~/.bashrc
 ````
 
-
-Run Docker daemon automatically at boot time via your profile file. To do this without your command line prompting for passwords, run the following command:
-
+5. Add the following to the end of the file
 ````
-sudo visudo
+# Start Docker daemon at start up
+if ! pgrep -x "dockerd" >/dev/null; then
+    sudo dockerd > /dev/null 2>&1 &
+    echo "Docker daemon started using: sudo dockerd > /dev/null 2>&1 &"
+fi
 ````
 
-This will open your /etc/sudoers file, which controls how sudo command are executed. We’ll want to allow our user to start dockerd without being prompted for a password. Add the following line to the bottom:
+Close and restart your WSL environment.
 
-$USER ALL=(ALL) NOPASSWD: /usr/bin/dockerd
-
-
-Now, we will update our profile file to automatically run the docker daemon if it’s not running yet. This can be done by adding the following lines to your profile. Please note, I’m using the zsh shell. If you’re using bash (like most people), you’ll need to change .zshrc by .bashrc.
-
-echo '# Start Docker daemon automatically when logging in if not running.' >> ~/.zshrc
-echo 'RUNNING=`ps aux | grep dockerd | grep -v grep`' >> ~/.zshrc
-echo 'if [ -z "$RUNNING" ]; then' >> ~/.zshrc
-echo '    sudo dockerd > /dev/null 2>&1 &' >> ~/.zshrc
-echo '    disown' >> ~/.zshrc
-echo 'fi' >> ~/.zshrc
-Finally, add your username to the docker group, so you don’t need to use sudo to run Docker commands.
-
-sudo usermod -a -G docker $USER
-Logout and log back in (or open a new terminal) for all changes to take effect. With the changes in effect, you should be able to run:
-
+Now you should be able to run:
+````
 docker run hello-world
+````
