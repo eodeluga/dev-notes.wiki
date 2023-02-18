@@ -91,8 +91,7 @@ sudo nano /etc/sudoers.d/skip_sudo_dockerd
 nano ~/.bashrc
 ````
 
-5. Add the following to the end of the file
-This starts the daemon if it is not already running.
+5. Add the following to the end of the file. This starts the daemon if it is not already running.
 ````
 # Start Docker daemon at start up
 if ! pgrep -x "dockerd" >/dev/null; then
