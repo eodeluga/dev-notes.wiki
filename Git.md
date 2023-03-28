@@ -5,7 +5,9 @@ If the commit only exists in your local repository and has not been pushed to yo
 
 1. On the command line, navigate to the repository that contains the commit you want to amend.
 
-2. Type `git commit --amend` and press Enter.
+2. Enter the following:
+
+    `git commit --amend`
 
 3. In your text editor, edit the commit message, and save the commit.
 
@@ -97,3 +99,29 @@ When you're ready to push your changes to GitHub, use the push --force command t
 
 ## Delete a particular remote-tracking branch
 `git branch -d -r origin/mybranch`
+
+## Merging branches
+* Ensure that you are in the branch that you want to merge the changes into.
+
+`git branch`
+
+**Note**: Use the following to switch to the correct branch if you are not
+    
+    git checkout {branch_name}
+
+* Merge the changes
+`git merge {branch_name_to_merge_into_current_branch}
+
+Git will then try to automatically merge the changes from the specified branch into the current branch.
+If there are any conflicts between the changes, Git will notify you and prompt you to resolve them manually.
+
+* Once you have resolved any conflicts, add and commit the changes using
+````
+git add
+git commit
+````
+
+* Push the changes to the remote repository
+    `git push`
+
+**Note**: It is always recommended to create a backup branch or clone of the repository before performing a merge in case anything goes wrong.
