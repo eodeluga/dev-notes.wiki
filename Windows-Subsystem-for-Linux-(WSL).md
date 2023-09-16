@@ -71,7 +71,7 @@ You will need to restart WSL for the update to take effect. You can restart WSL 
 
 `wsl --export Ubuntu-20.04 --vhd .\ubuntu-20.04.vhdx`
 
-## Importing a distro
+## Restoring / importing a distro
 
 * Restoring a backup distro
 
