@@ -65,7 +65,42 @@ You will need to restart WSL for the update to take effect. You can restart WSL 
 
 * Backup the instance (make sure to specify filename as a .tar)
 
-`wsl --export Ubuntu-20.04 ./wsl_backup.tar`
+`wsl --export Ubuntu-20.04 .\wsl_backup.tar`
+
+*Note*: You can also backup to a disk image which appears to be faster
+
+`wsl --export Ubuntu-20.04 --vhd .\ubuntu-20.04.vhdx`
+
+## Importing a distro
+
+* Restoring a backup distro
+
+`wsl --import ubuntu-20.04 .\ubuntu-20.04-distro-folder .\wsl_backup.tar`
+
+If you used the `--vhd` disk image export option, sometimes it makes sense to import from and set the location of the distro to where the vhdx file is located, using the `--import-in-place` option.
+
+* Import a disk image in place
+
+`wsl --import-in-place Ubuntu-20.04 .\ubuntu-20.04.vhdx`
+
+## Setting a default user after importing a distro
+
+Even if from a previously backed up distro with a default user set, after import the default user will be root
+
+The current [Microsoft recommended](https://docs.microsoft.com/en-us/windows/wsl/wsl-config#user-settings) way of setting the username in an instance is to create a /etc/wsl.conf in the instance with the following setting:
+
+* Edit the WSL config file
+
+`nano /etc/wsl.conf`
+
+```
+[user]
+default=username
+```
+
+Changing, of course, username to be your default username.
+
+Exit your distro/instance, then issue a `wsl --terminate <distroname>` from PowerShell or CMD. When you restart, the default user should be set.
 
 ## Fixing no Internet issue
 
