@@ -143,7 +143,7 @@ This is normally because DNS gets messed up
 
 ## [Connecting USB devices](https://learn.microsoft.com/en-us/windows/wsl/connect-usb)
 
-## [Mounting disks](https://learn.microsoft.com/en-us/windows/wsl/wsl2-mount-disk)
+## [Mounting Linux disks](https://learn.microsoft.com/en-us/windows/wsl/wsl2-mount-disk)
 
 ## [GPU compute acceleration](https://learn.microsoft.com/en-us/windows/wsl/tutorials/gpu-compute)
 
