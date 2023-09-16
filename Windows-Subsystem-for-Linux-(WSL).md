@@ -139,3 +139,14 @@ This is normally because DNS gets messed up
 
     `sudo chattr +i /etc/resolv.conf`
 
+# External guides
+
+## [Connecting USB devices](https://learn.microsoft.com/en-us/windows/wsl/connect-usb)
+
+## [Mounting disks](https://learn.microsoft.com/en-us/windows/wsl/wsl2-mount-disk)
+
+## [GPU compute acceleration](https://learn.microsoft.com/en-us/windows/wsl/tutorials/gpu-compute)
+
+## [FAQ](https://learn.microsoft.com/en-us/windows/wsl/faq)
+
+## [Troubleshooting](https://learn.microsoft.com/en-us/windows/wsl/troubleshooting)
