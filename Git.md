@@ -86,6 +86,17 @@ When you're ready to push your changes to GitHub, use the push --force command t
 
 `$ git push --force origin example-branch`
 
+# Creating a branch
+
+## Creating local branch
+`git branch localBranchName`
+
+## Create remote upstream branch
+git push --set-upstream origin localBranchName
+
+## Update remote tracking branch
+`git push -u origin localBranchName`
+
 # Deleting a branch
 
 ## Delete branch locally
