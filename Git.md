@@ -92,7 +92,7 @@ When you're ready to push your changes to GitHub, use the push --force command t
 `git branch localBranchName`
 
 ## Create remote upstream branch
-git push --set-upstream origin localBranchName
+`git push --set-upstream origin localBranchName`
 
 ## Update remote tracking branch
 `git push -u origin localBranchName`
