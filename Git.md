@@ -99,17 +99,24 @@ When you're ready to push your changes to GitHub, use the push --force command t
 
 # Deleting a branch
 
-## Delete branch locally
-`git branch -d localBranchName`
+## Delete merged branch
+`git branch -d branchName`
 
-## Delete branch remotely
+## Delete merged branches except a specified one
+git branch | grep -v "develop" | xargs git branch -d
+
+## Delete branch even if not fully merged
+`git branch -D branchName`
+
+## Delete remote branch
 `git push origin --delete remoteBranchName`
-
-## Delete all stale branches
-`git remote prune origin`
 
 ## Delete a particular remote-tracking branch
 `git branch -d -r origin/mybranch`
+
+## Delete stale remotes
+`git remote prune origin`
+
 
 ## Merging branches
 * Ensure that you are in the branch that you want to merge the changes into.
