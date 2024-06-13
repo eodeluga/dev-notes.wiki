@@ -97,7 +97,7 @@ When you're ready to push your changes to GitHub, use the push --force command t
 ## Update remote tracking branch
 `git push -u origin localBranchName`
 
-# Deleting a branch
+# <span style="color:blue">some *blue* text</span>Deleting a branch
 
 ## Delete merged branch
 `git branch -d branchName`
