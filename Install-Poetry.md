@@ -1,29 +1,30 @@
+## Download and run installation script
 ```
 curl -sSL https://install.python-poetry.org | python3 -
 ```
 
-# Generate completion script for Bash
+## Generate completion script for Bash
 ```
 poetry completions bash >> ~/.bash_completion
 ```
 
-# Make autocompletion take effect
+## Make autocompletion take effect
 ```
 . ~/.profile
 ```
 
-# Configure Poetry to keep venvs inside project
+## Configure Poetry to keep venvs inside project
 ```
 poetry config virtualenvs.in-project true
 ```
 
-# Create an app
+## Create an app
 ```
 poetry new greeter
 cd greeter
 ```
 
-# Edit project file
+## Edit project file
 `pyproject.toml`
 
 Add the following section
@@ -33,7 +34,7 @@ Add the following section
 greeter = "greeter.__main__:main"
 ```
 
-# Create the entrypoint file
+## Create the entrypoint file
 `./src/greeter/__main__.py`
 
 
@@ -54,7 +55,7 @@ if __name__ == "__main__":
     main()
 ```
 
-# Install dependencies and run
+## Install dependencies and run
 ```
 poetry install
 poetry run greeter Mike
