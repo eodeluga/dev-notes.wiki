@@ -1,7 +1,5 @@
 Welcome to the dev-notes wiki!
 
-## [Deployment](https://github.com/eodeluga/dev-notes/wiki/Deployment)
-
 ## [Docker](https://github.com/eodeluga/dev-notes/wiki/Install-Docker)
 
 ## [Git](https://github.com/eodeluga/dev-notes/wiki/Git)
