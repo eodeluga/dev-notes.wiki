@@ -1,5 +1,7 @@
 Welcome to the dev-notes wiki!
 
+## [Python](https://github.com/eodeluga/dev-notes/wiki/Python)
+
 ## [Docker](https://github.com/eodeluga/dev-notes/wiki/Install-Docker)
 
 ## [Git](https://github.com/eodeluga/dev-notes/wiki/Git)
