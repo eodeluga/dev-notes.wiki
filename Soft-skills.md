@@ -1,1 +1,0 @@
-[Surviving as a junior developer (it's a lot to do with communication)](http://)
