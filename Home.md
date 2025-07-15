@@ -16,7 +16,6 @@ It would be great for others to contribute by way of topics or amendments where 
 
 ## [Prisma](https://github.com/eodeluga/dev-notes/wiki/Prisma)
 
-## [Soft skills](https://github.com/eodeluga/dev-notes/wiki/Soft-skills)
 
 ## Testing
 
