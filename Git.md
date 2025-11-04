@@ -1,3 +1,21 @@
+# Git commit message prefixes
+
+Prefix | Purpose | Typical Usage
+-- | -- | --
+feat | A new feature or capability | Adding a new function, endpoint, component, etc.
+fix | A bug fix | Resolving a defect, regression, or incorrect behaviour.
+docs | Documentation only changes | Updating README, code comments, API docs, etc.
+style | Code style or formatting | Changing whitespace, indentation, naming, etc. (no logic changes).
+refactor | Code change that neither fixes a bug nor adds a feature | Improving structure, readability, or design without altering behaviour.
+perf | A change that improves performance | Optimisations such as caching, reducing complexity, etc.
+test | Adding or correcting tests | Unit, integration, or snapshot tests.
+build | Changes that affect the build system or external dependencies | Adjusting npm scripts, build pipelines, dependencies, or tooling.
+ci | Continuous Integration / deployment related changes | GitHub Actions, Jenkins, CircleCI, etc.
+chore | Routine tasks or maintenance | Version bumps, dependency updates, configuration tweaks, etc.
+revert | Reverting a previous commit | Undoing a change with the commit hash.
+***
+
+
 # Changing a commit message
 
 ## Commit has not been pushed online
