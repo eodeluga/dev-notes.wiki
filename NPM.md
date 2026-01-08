@@ -1,5 +1,5 @@
 ## [Releasing and publishing packages](https://github.com/eodeluga/dev-notes/wiki/Releasing-and-publishing-packages)
-## NPM Authentication
+## NPM authentication with GitHub
 
 * go here: https://github.com/settings/tokens.
 * click "Generate new token".
