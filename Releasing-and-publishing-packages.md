@@ -17,8 +17,9 @@ yarn test
 ## 2. Update Version & Changelog
 
 1. Edit the package manifest(s) to the target version, e.g. `1.0.2`.
-2. Update `CHANGELOG.md` (or add a section to the README) that summarises the release.
-3. Commit the changes:
+2. `(npm / yarn / bun etc) install` to ensure you have latest lockfiles
+3. Update `CHANGELOG.md` (or add a section to the README) that summarises the release.
+4. Commit the changes:
 
 ```bash
 git add path/to/package.json CHANGELOG.md
