@@ -102,13 +102,15 @@ git checkout -b hotfix/1.0.3 v1.0.2
 
 > **Tip:** If you only need to test a build in a consumer project before publishing, run `yarn build` (or the relevant build step) then `npm pack` inside the package directory and install the resulting `.tgz` file in the other project. This exactly matches what npm will deliver without relying on `yarn link`.
 
-# Tag commands quick ref
+## Tag commands quick ref
 
-* Local delete
-`git tag --delete v1.0.4`
+``` bash
+# local delete
+git tag --delete v1.0.4
 
-* Remote delete
+# remote delete
 git push origin --delete v1.0.4
 
-* Update local with remote
+# update local with remote
 git fetch --tags origin
+```
